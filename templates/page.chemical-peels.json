@@ -496,7 +496,7 @@
             "service_name": "Custom PCA Chemical Peel",
             "add_line": true,
             "service_extra": "",
-            "service_price": "125",
+            "service_price": "125+",
             "is_complimentary": false,
             "show_button": true,
             "button_text": "BOOK NOW",
