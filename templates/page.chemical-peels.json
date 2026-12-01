@@ -501,7 +501,7 @@
             "show_button": true,
             "button_text": "BOOK NOW",
             "button_link": "https://booking.mangomint.com/314399",
-            "service_description": "<p><strong>No two complexions are the same</strong>, and neither are our <em>no down time</em> peels.&nbsp;</p><p>Each PCA chemical peel is <strong>custom blended </strong>for your skin goals.</p><p></p><p><strong>PCA Peels help to:&nbsp;</strong></p><p>• Lighten, brighten, & tighten&nbsp;</p><p>• Smooth fine lines and wrinkles&nbsp;</p><p>• Fade sun damage&nbsp;</p><p>• Refresh the overall look of your skin with no downtime&nbsp;</p><p></p><p>Recommended as a series of 3 or 6 treatments every 3 to 4 weeks.&nbsp;</p><p></p><p>+ 25 to add treatment to neck&nbsp;</p><p>+ 75 to add treatment to neck & décolleté</p>"
+            "service_description": "<p><strong>No two complexions are the same</strong>, and neither are our <em>no down time</em> peels.&nbsp;</p><p>Each PCA chemical peel is <strong>custom blended </strong>for your skin goals.</p><p></p><p><strong>PCA Peels help to:&nbsp;</strong></p><p>• Lighten, brighten, & tighten&nbsp;</p><p>• Smooth fine lines and wrinkles&nbsp;</p><p>• Fade sun damage&nbsp;</p><p>• Refresh the overall look of your skin with no downtime&nbsp;</p><p></p><p>Recommended as a series of 3 or 6 treatments every 3 to 4 weeks.&nbsp;</p><p></p><p>+ 30 to add treatment to neck&nbsp;</p><p>+ 75 to add treatment to neck<strong> & décolleté</strong></p>"
           }
         }
       },
@@ -590,7 +590,7 @@
             "service_name": "Extended Neck Peel",
             "add_line": false,
             "service_extra": "",
-            "service_price": "25",
+            "service_price": "30",
             "is_complimentary": false,
             "show_button": true,
             "button_text": "BOOK NOW",
