@@ -14,7 +14,8 @@
       "custom_css": [
         "h1 {color: white;}",
         "h2 {color: white;}",
-        "p {color: white;}"
+        "p {color: white;}",
+        ".sl-tri__body{margin: auto;}"
       ],
       "name": "Triple Heros",
       "settings": {
